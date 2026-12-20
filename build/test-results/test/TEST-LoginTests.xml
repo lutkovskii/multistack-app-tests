@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="LoginTests" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-20T11:34:13" hostname="VNE-NN-23-374" time="13.45">
+  <properties/>
+  <testcase name="missingPasswordTest()" classname="LoginTests" time="3.26"/>
+  <testcase name="successfulLoginTest()" classname="LoginTests" time="2.601"/>
+  <testcase name="emptyLoginTest()" classname="LoginTests" time="1.845"/>
+  <testcase name="wrongPasswordTest()" classname="LoginTests" time="3.049"/>
+  <testcase name="bigLoginTest()" classname="LoginTests" time="2.694"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Dec 20, 2026 2:34:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 20, 2026 2:34:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 20, 2026 2:34:20 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 20, 2026 2:34:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 20, 2026 2:34:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+]]></system-err>
+</testsuite>
